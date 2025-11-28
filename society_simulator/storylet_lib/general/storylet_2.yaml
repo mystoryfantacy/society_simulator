@@ -1,0 +1,680 @@
+category: Storylet02
+events:
+  - title: 亲子互动
+    category: Memorable
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        age_in: [2,3]
+    constraints:
+      - type: occurrence
+        value: 2
+    short_story: "父母照顾 ${roles.A.name} 吃奶、睡觉、逗乐。"
+    prompt:
+      requirements:
+        - "不超过150字"
+        - 请以小说叙事的风格，写出这个事件值得记住的片段。
+      template: |
+        你正在叙述一个人生故事。当前角色是 ${roles.A.name}。
+        当前发生的事件表现的是亲子之间的互动。
+        可能的场景有：
+          “喂奶：母乳喂养 / 奶粉喂养 / 母亲因病无法喂养”
+          “安抚：母亲抱睡 / 父亲哄睡 / 被忽视哭泣无人管”
+          父母教说话 / 唱儿歌 / 打骂不准哭
+
+
+  - title: 环境互动
+    category: Memorable
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        age_in: [2,3]
+    constraints:
+      - type: occurrence
+        value: 2
+    short_story: "${roles.A.name} 爬来爬去，对世界充满了好奇。"
+    prompt:
+      requirements:
+        - "不超过150字"
+        - 请以小说叙事的风格，写出这个事件值得记住的片段
+      template: |
+        你正在叙述一个人生故事。当前角色是 ${roles.A.name}。
+        当前发生的事件表现的是角色与环境之间的互动。
+        可能的场景有：
+          家庭氛围：温馨（亲人围绕）/ 混乱（家庭矛盾）
+          居住环境：农村老屋 / 城市公寓 / 难民营
+          去公园看小动物 / 接触小伙伴 / 被家中宠物抓伤
+
+
+  - title: 重大风险类
+    category: TurningPoint
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        age_in: [2,3]
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 得了一场重病，家里人为此操碎了心。"
+    prompt:
+      requirements:
+        - "不超过150字"
+        - 请以小说叙事的风格，写出这个事件值得记住的片段。
+      template: |
+        你正在叙述一个人生故事。当前角色是 ${roles.A.name}。
+        当前发生的事件表现的是角色遭遇重大变故。
+        可能的变故有：
+          严重疾病（肺炎、心脏病）
+          家庭事故（摔下床 / 烫伤）
+
+
+  - title: 成长类
+    category: Memorable
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        age_in: [2]
+    constraints:
+      - type: occurrence
+        value: 2
+    short_story: "${roles.A.name} 蹒跚学步，牙牙学语。"
+    prompt:
+      requirements:
+        - "不超过150字"
+        - 请以小说叙事的风格，写出这个事件值得记住的片段。
+      template: |
+        你正在叙述一个人生故事。当前角色是 ${roles.A.name}。
+        当前发生的事件表现的是角色成长的过程。
+        可能的场景和画面有：
+          学走路：第一次走稳 / 多次摔倒 / 发育迟缓
+          学会叫爸爸妈妈
+
+
+  - title: 成长类
+    category: Memorable
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        age_in: [3, 4]
+    constraints:
+      - type: occurrence
+        value: 4
+    short_story: "${roles.A.name} 开始学习独立吃饭、上厕所；偶尔还会尿床被批评。"
+    prompt:
+      requirements:
+        - "不超过150字"
+        - 请以小说叙事的风格，写出这个事件值得记住的片段。
+      template: |
+        你正在叙述一个人生故事。当前角色是 ${roles.A.name}。
+        当前发生的事件表现的是角色成长的过程。
+        可能的场景和画面有：
+          语言发展：会说短句 / 口吃 / 沉默寡言
+          上厕所：开始如厕训练 / 尿床 / 受惩罚
+          用勺子吃饭 / 乱扔食物 / 被强迫灌食
+          独立吃饭成功 / 偏食严重 / 父母放任看电视
+
+  - title: 亲子互动
+    category: Memorable
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        age_in: [3, 4, 5]
+    constraints:
+      - type: occurrence
+        value: 4
+    short_story: "${roles.A.name} 不顾危险跑来跑去，让父母生气地训斥。"
+    prompt:
+      requirements:
+        - "不超过150字"
+        - 请以小说叙事的风格，写出这个事件值得记住的片段。
+      template: |
+        你正在叙述一个人生故事。当前角色是 ${roles.A.name}。
+        当前发生的事件表现的是亲子之间的互动。
+        可能的场景有：
+          父母陪玩拼图 / 讲故事 / 经常被忽略
+          父母带去游乐园 / 带去看医生打针 / 父母因工作缺席
+          父母辅导绘本 / 亲子冲突（不听话挨打）
+
+  - title: 亲子互动
+    category: Memorable
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        age_in: [5, 6]
+      - name: B
+        require: false
+        age_range: [3, 9]
+    constraints:
+      - type: occurrence
+        value: 2
+    short_story: |
+      父母带 ${roles.A.name} 出去玩。
+      <?roles.B>遇到了 ${roles.B.name}，开心地跟他玩耍。</roles.B>
+    prompt:
+      requirements:
+        - "不超过150字"
+        - 请以小说叙事的风格，写出这个事件值得记住的片段。
+      template: |
+        你正在叙述一个人生故事。当前角色是 ${roles.A.name}。
+        当前发生的事件表现的是亲子之间的互动。
+        可能的场景有：
+          父母带去旅行 / 与父母发生对抗
+          参加兴趣班（舞蹈、画画）/ 被迫学习
+          父母为入学焦虑
+
+  - title: 认知发展
+    category: Memorable
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        age_in: [5, 6]
+    constraints:
+      - type: occurrence
+        value: 2
+    short_story: |
+      "${roles.A.name} 完整地背下了古诗《静夜思》,数清了一只手的手指数，父母奖励了一只玩具。"
+    prompt:
+      requirements:
+        - "不超过150字"
+        - 请以小说叙事的风格，写出这个事件值得记住的片段。
+      template: |
+        你正在叙述一个人生故事。当前角色是 ${roles.A.name}。
+        当前发生的事件表现的是成长过程中认知发展的节点型事件。
+        可能的场景有：
+          学会简单写字 / 能背古诗
+          识字量扩大 / 数学启蒙
+
+  - title: "教育学生"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 1
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:老师']
+    short_story: |
+      "${roles.A.name} 教育 ${roles.B.name}。"
+    prompt:
+      requirements:
+        - "不超过100字"
+        - 请以小说叙事的风格描述这个情景，自行创作故事内容使得故事更生动自然。
+      template: |
+        你正在叙述一个人生故事。当前角色为
+          ${roles.A.name}, 是一名老师；
+          ${roles.B.name}，是学生；
+
+        当前发生的事件是： ${roles.A.name} 正在教育 ${roles.B.name}。
+
+  - title: "竞选优秀教师"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+        status: ['/edu_research/school/teacher']
+      - name: B
+        require: true
+        status: ['/edu_research/school/teacher']
+    constraints:
+      - type: occurrence
+        value: 1
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同事']
+    short_story: |
+      "${roles.A.name} 和 ${roles.B.name} 竞选优秀教师。"
+    prompt:
+      requirements:
+        - "不超过100字"
+        - 请以小说叙事的风格描述这个情景，自行创作故事内容使得故事更生动自然。
+      template: |
+        你正在叙述一个人生故事。当前角色为
+          ${roles.A.name}, 是一名老师；
+          ${roles.B.name}，是一名老师；
+          两人是同事
+
+        当前发生的事件是： ${roles.A.name} 与 ${roles.B.name} 竞选优秀教师，其中一人遗憾落选。
+
+  - title: "指导工作"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:领导']
+    short_story: |
+      "${roles.A.name} 指导下属 ${roles.B.name} 的工作。"
+    prompt:
+      requirements:
+        - "不超过100字"
+        - 请以小说叙事的风格描述这个情景，自行创作故事内容使得故事更生动自然。
+      template: |
+        当前角色为
+          ${roles.A.name}；
+          ${roles.B.name}；
+
+        当前发生的事件是：
+          ${roles.A.name} 指导下属 ${roles.B.name} 的工作。
+
+
+
+  - title: "师生互动"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:老师']
+      - type: occurrence
+        value: 1
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 发生了一次富有意义的师生互动。"
+    prompt:
+      requirements:
+        - "不超过100字"
+        - 请以小说叙事风格描述这一场景，自行创作故事细节，使故事自然、生动且体现人物情感。
+      template: |
+        ${roles.A.name}, 是一名老师；
+        ${roles.B.name}, 是一名学生；
+        两人是师生关系。
+        当前发生的事件是：${roles.A.name} 与 ${roles.B.name} 有一次有意义的互动，
+        可能是课堂上的交流、课后指导、鼓励、批评或启发等。
+
+
+  - title: "师生冲突"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:老师']
+      - type: occurrence
+        value: 1
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 因教学过程中的分歧发生了冲突。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事的风格描述这个场景，自行创作故事细节，使冲突自然、富有情感，并可暗含反思或成长的意味。
+      template: |
+        你正在叙述一个人生故事。
+          ${roles.A.name}, 是一名老师；
+          ${roles.B.name}, 是一名学生；
+          两人是师生关系。
+        当前发生的事件是：${roles.A.name} 在教学或交流过程中与 ${roles.B.name} 发生了冲突，
+        可能因为纪律、意见分歧或批评与反抗而起。
+
+
+  - title: "同学互助"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+        status: ['/edu_research/school/student']
+      - name: B
+        require: true
+        status: ['/edu_research/school/student']
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学']
+      - type: occurrence
+        value: 1
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 在学习或生活中互相帮助，共同成长。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事的风格描述这个场景，体现友情与成长。
+      template: |
+        ${roles.A.name}, 是学生；
+        ${roles.B.name}, 是学生；
+        两人是同学。
+        当前发生的事件是：${roles.A.name} 与 ${roles.B.name} 在学习或生活中互相帮助，
+        可能是辅导功课、照顾彼此或一起克服困难。
+        
+
+
+  - title: "同学冲突"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+        status: ['/edu_research/school/student']
+      - name: B
+        require: true
+        status: ['/edu_research/school/student']
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学']
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 因误会或意见不合发生冲突。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事的风格描述这个情景，体现青春期的冲突与心理变化。
+      template: |
+        ${roles.A.name} ；
+        ${roles.B.name} ；
+        两人是同学。
+        当前发生的事件是：${roles.A.name} 与 ${roles.B.name} 因误会、竞争或性格冲突发生了矛盾，
+        可能有争吵、冷战或情绪对立。
+
+
+  - title: "同学竞争"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+        status: ['/edu_research/school/student']
+      - name: B
+        require: true
+        status: ['/edu_research/school/student']
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学']
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 在学习或比赛中展开竞争。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事的风格描述这个场景，展现竞争中的情感与成长。
+      template: |
+        ${roles.A.name}；
+        ${roles.B.name}；
+        两人是同学。
+        当前发生的事件是：${roles.A.name} 与 ${roles.B.name} 在学习、竞赛或选拔中展开竞争，
+        他们的关系中既有紧张也有相互激励。
+
+
+  - title: "同学误解"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+        status: ['/edu_research/school/student']
+      - name: B
+        require: true
+        status: ['/edu_research/school/student']
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学']
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 因某件小事产生误会，关系一度紧张。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事的风格描述这个情景，展现误会、情绪与理解的变化。
+      template: |
+        ${roles.A.name}；
+        ${roles.B.name}；
+        两人是同学。
+        当前发生的事件是：${roles.A.name} 与 ${roles.B.name} 因误会或他人传言产生矛盾，
+        关系一度紧张，后来才逐渐化解。
+
+
+  - title: "教学合作"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+        status: ['/edu_research/school/teacher']
+      - name: B
+        require: true
+        status: ['/edu_research/school/teacher']
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同事']
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 被分配共同负责一项教学任务，起初理念不同，经过磨合达成默契。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事的风格描述这一过程，使故事自然且富有情感。
+      template: |
+        你正在叙述一个人生故事。
+          ${roles.A.name}，是教师；
+          ${roles.B.name}，是教师；
+          两人是同事。
+        当前发生的事件是：${roles.A.name} 与 ${roles.B.name} 被安排共同策划或执行一项教学工作，
+        因教学理念或方法差异起初出现分歧，最终通过沟通和理解建立起良好合作关系。
+
+
+  - title: "教学理念冲突"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+        status: ['/edu_research/school/teacher']
+      - name: B
+        require: true
+        status: ['/edu_research/school/teacher']
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同事']
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 因教学理念不同发生激烈争论。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事的风格展现冲突的张力与转变的细腻情感。
+      template: |
+        ${roles.A.name}；
+        ${roles.B.name}；
+        两人是同事。
+        当前发生的事件是：${roles.A.name} 与 ${roles.B.name} 在教学理念或教育方式上出现分歧，
+        争论激烈，情绪紧张，最终在反思或结果中逐渐理解彼此的立场。
+
+
+
+  - title: "职称竞争"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同事']
+    short_story: |
+      "${roles.A.name} 与 ${roles.B.name} 竞争同一个职称，暗暗较劲。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事风格描述这段微妙的心理变化与人际互动。
+      template: |
+        ${roles.A.name}；
+        ${roles.B.name}；
+        两人是同事。
+        当前发生的事件是：学校评选职称，
+        ${roles.A.name} 与 ${roles.B.name} 都是候选人，彼此暗暗较劲。
+        结果揭晓后，竞争带来复杂的情感起伏，也改变了他们的关系。
+
+
+  - title: "互相扶持"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同事']
+    short_story: |
+      "${roles.A.name} 在教学工作中遇到困难，${roles.B.name} 主动给予帮助，两人建立起深厚的友谊。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事风格描述这段从紧张到理解的情感转变。
+      template: |
+        ${roles.A.name}；
+        ${roles.B.name}；
+        两人是同事。
+        当前发生的事件是：${roles.A.name} 在教学或科研中遇到困难，
+        ${roles.B.name} 主动伸出援手，陪伴、指导或鼓励。
+        这段经历让两人的关系更加亲近，彼此建立信任。
+
+
+  - title: "误会与和解"
+    category: Memorable
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同事']
+    short_story: |
+      "${roles.A.name} 误会了 ${roles.B.name} 的意图，关系一度紧张，最终通过交流重归于好。"
+    prompt:
+      requirements:
+        - "不超过120字"
+        - 请以小说叙事风格描述这段从紧张到理解的情感转变。
+      template: |
+        ${roles.A.name}；
+        ${roles.B.name}；
+        两人是同事。
+        当前发生的事件是：一次误会或流言让 ${roles.A.name} 与 ${roles.B.name} 关系紧张，
+        后来通过沟通、解释与反思，误会逐渐化解。
+
+
+  - title: 第一次小组合作
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 1
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学']
+
+    short_story: "一次阅读作业的小组合作中，${roles.A.name} 主动组织队员，让 ${roles.B.name} 第一次感到被信任。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        ${roles.A.name} 在第一次小组合作中展现组织能力的瞬间，以及 ${roles.B.name} 因被信任而产生的触动。
+
+  - title: 与世界的第一次碰撞
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        status: ['/edu_research/school/teacher']
+    short_story: "${roles.A.name} 在演讲比赛中失利，怀疑努力的价值。老师告诉他：找到每天能做的事情，就是意义。"
+    prompt:
+      requirements:
+        - "不超过160字"
+      template: |
+        "${roles.A.name} 在演讲比赛中失利，怀疑努力的价值。老师告诉他：找到每天能做的事情，就是意义。"
+
+  - title: 感受到被需要的一刻
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 2
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学']
+    short_story: "${roles.A.name} 陪 ${roles.B.name} 处理家庭作业的难题，那一刻他第一次体会到自己可以改变别人的一天。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        描述 ${roles.A.name} 帮助 ${roles.B.name} 的过程，以及那份“原来我也能做到”的情感变化。

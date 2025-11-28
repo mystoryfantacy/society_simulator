@@ -1,0 +1,174 @@
+- age: 1
+  motivation: "探索世界，理解周围人"
+  emotion: "好奇与依赖"
+  action: "模仿父母动作"
+  objective_result: "父母对他态度温和或疏远"
+  subjective_interpretation: "他感受到安全或初步不安，学会观察世界"
+
+- age: 2
+  motivation: "建立自我与他人关系"
+  emotion: "黏人且敏感"
+  action: "尝试抓住关心他的人"
+  objective_result: "他发现并非所有人都会回应"
+  subjective_interpretation: "他意识到关系的价值与不稳定"
+
+- age: 3
+  motivation: "尝试获得关注"
+  emotion: "焦虑与渴望"
+  action: "表现自己，寻求认可"
+  objective_result: "努力并非总得到回应"
+  subjective_interpretation: "他开始理解世界的竞争性"
+
+- age: 4
+  motivation: "模仿强者以获得认可"
+  emotion: "羡慕与嫉妒"
+  action: "观察并复制他人的行为"
+  objective_result: "他看到别人更受欢迎或能力更强"
+  subjective_interpretation: "他认为只有变强才能不被落下"
+
+- age: 5
+  motivation: "追求力量以避免被抛下"
+  emotion: "嫉妒与向往"
+  action: "模仿强者"
+  objective_result: "事件的结果挫败了他"
+  subjective_interpretation: "他认为自己还不够强，只有变得更强才能不被抛下"
+
+- age: 6
+  motivation: "尝试在同伴中获得地位"
+  emotion: "竞争心与不安"
+  action: "努力模仿并超越他人"
+  objective_result: "同伴的能力让他感到压力"
+  subjective_interpretation: "他把压力转化为成长动力"
+
+- age: 7
+  motivation: "追求独立与掌控"
+  emotion: "固执与敏感"
+  action: "尝试自己解决问题"
+  objective_result: "独立尝试有成功也有挫败"
+  subjective_interpretation: "他认为掌控力和强大是安全感的来源"
+
+- age: 8
+  motivation: "探索力量与规则"
+  emotion: "好奇与焦虑"
+  action: "测试规则和能力极限"
+  objective_result: "发现自己的局限"
+  subjective_interpretation: "他相信力量是获得自由的关键"
+
+- age: 9
+  motivation: "理解社会结构"
+  emotion: "渴望被认可"
+  action: "观察并模仿领导者"
+  objective_result: "他感受到社会层级和差距"
+  subjective_interpretation: "他意识到力量决定位置与尊重"
+
+- age: 10
+  motivation: "自我能力突破"
+  emotion: "自尊与焦虑交织"
+  action: "刻意练习强化技能"
+  objective_result: "练习有成效也有失败"
+  subjective_interpretation: "他坚信只有努力和力量才能不被淘汰"
+
+- age: 11
+  motivation: "保护亲近的人"
+  emotion: "责任感与孤独"
+  action: "尝试独立解决问题"
+  objective_result: "保护尝试常伴挫折"
+  subjective_interpretation: "他相信力量是守护他人的唯一手段"
+
+- age: 12
+  motivation: "挑战极限以获得自我认可"
+  emotion: "渴望与不满"
+  action: "主动寻找高难度任务"
+  objective_result: "任务有时成功有时失败"
+  subjective_interpretation: "失败强化他必须变强的信念"
+
+- age: 13
+  motivation: "理解自己与家族责任"
+  emotion: "焦虑与抗拒"
+  action: "内心挣扎，外在强硬"
+  objective_result: "家庭环境或事件让他感到压力"
+  subjective_interpretation: "他认为必须变强才能掌控命运"
+
+- age: 14
+  motivation: "追求力量以应对不公"
+  emotion: "愤怒与执着"
+  action: "刻意训练挑战强者"
+  objective_result: "挑战常伴失败或挫败"
+  subjective_interpretation: "他把挫败视为动力，强化变强信念"
+
+- age: 15
+  motivation: "证明自己，不再依赖他人"
+  emotion: "孤独感与自尊心"
+  action: "独自行动，避免示弱"
+  objective_result: "尝试独立往往遇到阻碍"
+  subjective_interpretation: "他认为孤独是成长的必经之路"
+
+- age: 16
+  motivation: "探索力量极限"
+  emotion: "野心与焦虑"
+  action: "主动寻找磨炼机会"
+  objective_result: "遇到强者或意外困难"
+  subjective_interpretation: "他认为世界在测试他的强度"
+
+- age: 17
+  motivation: "追求自我认同"
+  emotion: "孤独与期待"
+  action: "尝试建立深层联系，但保持警惕"
+  objective_result: "有人接近但关系不稳"
+  subjective_interpretation: "他理解力量不等于信任，需要靠自己"
+
+- age: 18
+  motivation: "权衡力量与信任"
+  emotion: "谨慎与好奇"
+  action: "小心尝试合作"
+  objective_result: "合作过程充满波折"
+  subjective_interpretation: "他逐渐明白力量只是基础，关系同样重要"
+
+- age: 19
+  motivation: "寻找人生定位"
+  emotion: "困惑与期待"
+  action: "尝试多种角色与任务"
+  objective_result: "经历中有成功也有失误"
+  subjective_interpretation: "他理解挫败和成就是成长的一部分"
+
+- age: 20
+  motivation: "初步感知‘关系价值’"
+  emotion: "淡淡的感动"
+  action: "允许他人靠近"
+  objective_result: "有人主动理解或支持他"
+  subjective_interpretation: "他认为自己不再完全孤独"
+
+- age: 21
+  motivation: "稳固自我认知"
+  emotion: "安心与警觉并存"
+  action: "平衡独立与依赖"
+  objective_result: "生活中有人支持他，也有挑战"
+  subjective_interpretation: "他理解力量与关系需并行"
+
+- age: 22
+  motivation: "形成社会价值观"
+  emotion: "自信中带反思"
+  action: "选择性依赖他人"
+  objective_result: "遇到需要合作的复杂事件"
+  subjective_interpretation: "他认识到力量和信任都决定结果"
+
+- age: 23
+  motivation: "寻找人生使命感"
+  emotion: "期望与责任感"
+  action: "尝试承担更大责任"
+  objective_result: "任务结果常带考验"
+  subjective_interpretation: "他把每次挑战理解为命运赋予的试炼"
+
+- age: 24
+  motivation: "稳固影响力"
+  emotion: "自信与谨慎"
+  action: "引导他人并展现能力"
+  objective_result: "他开始在群体中形成影响"
+  subjective_interpretation: "他理解力量不仅为自己，也可保护和影响他人"
+
+- age: 25
+  motivation: "确立人生方向"
+  emotion: "平静中带坚决"
+  action: "选择性承担使命并持续成长"
+  objective_result: "个人能力与社会地位逐步稳固"
+  subjective_interpretation: "他理解力量和关系的平衡才是长久之道"

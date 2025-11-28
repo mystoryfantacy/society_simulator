@@ -1,0 +1,175 @@
+
+- age: 1
+  motivation: "渴望被看见"          # 深层驱动力
+  emotion: "孤独、困惑"              # 核心情绪
+  action: "试图接近其他孩子"        # 条件反射式的典型行为
+  objective_result: "被大人刻意避开" # 事件客观带来的后果
+  subjective_interpretation: "觉得自己哪里做错了"
+
+- age: 2
+  motivation: "想从他人那里得到温暖"
+  emotion: "被拒绝后的苦涩"
+  action: "模仿别人看起来受欢迎的行为"
+  objective_result: "模仿失败，被嘲笑"
+  subjective_interpretation: "别人不喜欢我，是我不够好"
+
+- age: 3
+  motivation: "寻找归属感"
+  emotion: "深深的孤立感"
+  action: "主动加入邻里的游戏"
+  objective_result: "被排除在外"
+  subjective_interpretation: "我只能靠自己"
+
+- age: 4
+  motivation: "向世界证明自己不是坏孩子"
+  emotion: "委屈与焦躁"
+  action: "故意搞恶作剧吸引注意"
+  objective_result: "被大人训斥"
+  subjective_interpretation: "好孩子也没人看见，那我坏一点也无所谓"
+
+- age: 5
+  motivation: "被认可"
+  emotion: "内心渴望被肯定"
+  action: "帮别人跑腿、做好事"
+  objective_result: "做好事无人理解"
+  subjective_interpretation: "原来努力也没人看到"
+
+- age: 6
+  motivation: "证明自己存在的价值"
+  emotion: "空虚"
+  action: "在院子里一个人练体术"
+  objective_result: "练得满身伤"
+  subjective_interpretation: "我必须变强，不然永远被忽视"
+
+- age: 7
+  motivation: "渴望同伴"
+  emotion: "羡慕别人的友谊"
+  action: "主动跟同龄人搭话"
+  objective_result: "被冷淡回应"
+  subjective_interpretation: "我肯定哪里不对劲"
+
+- age: 8
+  motivation: "希望被当成普通孩子"
+  emotion: "疲惫"
+  action: "尝试融入集体活动"
+  objective_result: "参与失败，被排挤"
+  subjective_interpretation: "他们并不想要我"
+
+- age: 9
+  motivation: "寻找情绪出口"
+  emotion: "易怒"
+  action: "继续用恶作剧吸引注意"
+  objective_result: "名声更差"
+  subjective_interpretation: "越没人理我，我越想大声证明我存在"
+
+- age: 10
+  motivation: "想被认可为努力的人"
+  emotion: "倔强"
+  action: "坚持训练但进步缓慢"
+  objective_result: "仍被嘲笑实力弱"
+  subjective_interpretation: "实力弱就得不到认可吗？那我继续练"
+
+- age: 11
+  motivation: "被同伴接纳"
+  emotion: "敏感、脆弱"
+  action: "拼命讨好别人"
+  objective_result: "被认为讨嫌"
+  subjective_interpretation: "讨好也没用，只有做自己"
+
+- age: 12
+  motivation: "保护他人、与人建立联系"
+  emotion: "软而坚的善良"
+  action: "第一次想保护弱者"
+  objective_result: "虽然失败但被看见"
+  subjective_interpretation: "有人注意到我了……原来我是能帮到人的"
+
+- age: 13
+  motivation: "赢得真正的友谊"
+  emotion: "期待"
+  action: "坚持与同伴互动"
+  objective_result: "结识第一个理解他的人"
+  subjective_interpretation: "原来我可以拥有朋友"
+
+- age: 14
+  motivation: "守护来之不易的羁绊"
+  emotion: "珍惜、责任感"
+  action: "愿意为朋友吃苦"
+  objective_result: "关系加深"
+  subjective_interpretation: "有朋友真好，我要更努力守护大家"
+
+- age: 15
+  motivation: "让所有人承认自己的价值"
+  emotion: "热血、渴望变强"
+  action: "刻苦训练"
+  objective_result: "实力显著提升"
+  subjective_interpretation: "我也能做到，只要一直坚持"
+
+- age: 16
+  motivation: "追赶同龄中的强者"
+  emotion: "斗志"
+  action: "主动挑战更强的对手"
+  objective_result: "惨败但学到东西"
+  subjective_interpretation: "失败是成长的一步，我不会放弃"
+
+- age: 17
+  motivation: "成为能依靠的伙伴"
+  emotion: "自信"
+  action: "带领同伴执行任务"
+  objective_result: "第一次成功领导团队"
+  subjective_interpretation: "原来我也能让别人放心"
+
+- age: 18
+  motivation: "承担更大的责任"
+  emotion: "沉稳、坚定"
+  action: "独立处理危急事件"
+  objective_result: "救下重要之人"
+  subjective_interpretation: "守护别人让我变得更强"
+
+- age: 19
+  motivation: "成为大家相信的存在"
+  emotion: "温暖的力量感"
+  action: "调和队友矛盾"
+  objective_result: "团队关系改善"
+  subjective_interpretation: "我能带来正面的改变"
+
+- age: 20
+  motivation: "突破自己的极限"
+  emotion: "决心"
+  action: "闭关式训练"
+  objective_result: "实力大幅跃升"
+  subjective_interpretation: "越来越接近我心中的自己了"
+
+- age: 21
+  motivation: "带来希望"
+  emotion: "光一样的温度"
+  action: "鼓励并帮助他人"
+  objective_result: "成为大家的精神支柱"
+  subjective_interpretation: "我想继续照亮别人"
+
+- age: 22
+  motivation: "解决更大的冲突"
+  emotion: "担当感"
+  action: "主导一次关键任务"
+  objective_result: "避免了大范围的悲剧"
+  subjective_interpretation: "原来我有改变世界的力量"
+
+- age: 23
+  motivation: "守护更广的范围"
+  emotion: "成熟的温柔"
+  action: "负责指导年轻人"
+  objective_result: "学员们十分信任他"
+  subjective_interpretation: "曾经想要被守护的我，现在能守护别人"
+
+- age: 24
+  motivation: "成为支柱"
+  emotion: "稳固的善良"
+  action: "承担重要岗位"
+  objective_result: "被公认可靠"
+  subjective_interpretation: "我终于走到了这一步"
+
+- age: 25
+  motivation: "让所有人都有归属感"
+  emotion: "宽广的爱"
+  action: "推动组织与人群的融合"
+  objective_result: "成为社区核心人物"
+  subjective_interpretation: "从孤独的孩子到大家依靠的存在，我做到了"

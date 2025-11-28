@@ -1,0 +1,285 @@
+category: Core_Storylet01
+events:
+  - title: find_exception
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        status: ['middle/student']
+      - name: B
+        require: true
+        status: ['middle/student']
+        state: ['!LifeStatus:Died']
+    constraints:
+      - type: occurrence
+        value: 10
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学']
+    effects:
+      - type: action
+        value:
+          action: [kill]
+          target: [B]
+    short_story: "${roles.A.name} 与 ${roles.B.name} 一起外出游玩遭遇意外，${roles.A.name} 在 ${roles.B.name} 死亡瞬间接触到他，忽然感觉像是看到了神，觉得不真实。"
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          ${roles.A.name} 与 ${roles.B.name} 一起外出游玩遭遇意外，${roles.A.name} 在 ${roles.B.name} 死亡瞬间接触到他，忽然感觉像是看到了神，觉得不真实。
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。
+
+  - title: find_exception
+    trigger_event: ['died']
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 10
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学', 'school:老师', 'school:同事', 'school:学生']
+    short_story: "${roles.A.name} 去世时 ${roles.B.name} 在场，${roles.B.name} 在 ${roles.A.name} 死亡瞬间接触到他，忽然感觉像是看到了神，觉得不真实。"
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          ${roles.A.name} 去世时 ${roles.B.name} 在场，${roles.B.name} 在 ${roles.A.name} 死亡瞬间接触到他，忽然感觉像是看到了神，觉得不真实。
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。
+
+  - title: talk_exception
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+      - name: C
+        require: false
+    constraints:
+      - type: occurrence
+        value: 10
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学', 'school:老师', 'school:同事', 'school:学生']
+      - type: relation
+        value:
+          roles: [B, C]
+          is: ['school:同学', 'school:老师', 'school:同事', 'school:学生']
+    short_story: |
+      人们在讨论着“在人死亡的瞬间接触到他的其他人会有神迹体验”。
+      参与者有：
+        ${roles.A.name}
+        ${roles.B.name} 
+        <?roles.c> ${roles.C.name} </roles.c>
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          “在人死亡的瞬间接触到他的其他人会有神迹体验” 在社会上广泛传播,不少人说有过这样的体验。
+          人们结合着他们各自的经验来谈论这个话题。
+          参与者有：
+            ${roles.A.name}
+            ${roles.B.name} 
+            <?roles.c> ${roles.C.name} </roles.c>
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。
+
+  - title: study_exception
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 10
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学', 'school:老师', 'school:同事', 'school:学生']
+    short_story: |
+      ${roles.A.name} 和 ${roles.B.name} 对“在人死亡的瞬间接触到他的其他人会有神迹体验”的现象很好奇，经过研究案例发现感知力高的人更容易体验到
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          ${roles.A.name} 和 ${roles.B.name} 对“在人死亡的瞬间接触到他的其他人会有神迹体验”的现象很好奇，经过研究案例发现感知力高的人更容易体验到。
+          而且有些人甚至能清晰地看到神的样子、听到神的话语。
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。
+
+  - title: study_exception
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 10
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学', 'school:老师', 'school:同事', 'school:学生']
+    short_story: |
+      ${roles.A.name} 和 ${roles.B.name} 对“在人死亡的瞬间接触到他的其他人会有神迹体验”的现象很好奇，研究案例发现有人说人的寿命在100岁左右，但现实世界人么到25岁就会死去。
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          ${roles.A.name} 和 ${roles.B.name} 对“在人死亡的瞬间接触到他的其他人会有神迹体验”的现象很好奇，研究案例发现有人说人的寿命在100岁左右，但现实世界人么到25岁就会死去。
+          这一现象让人很不解。
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。
+
+
+  - title: use_exception
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        status: ['middle/president']
+    constraints:
+      - type: occurrence
+        value: 10
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学', 'school:老师', 'school:同事', 'school:学生']
+    short_story: |
+      ${roles.A.name} 作为校长在媒体上对人们说据研究感知高的人“在他人死亡瞬间能通过接触死者获得更清楚的神迹体验”, 要在学校中开设感知力训练班。
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          ${roles.A.name} 作为校长在媒体上对人们说据研究感知高的人“在他人死亡瞬间能通过接触死者获得更清楚的神迹体验”，要在学校中开设感知力训练班。
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。
+
+  - title: improve_ability
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 10
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:老师']
+    effects:
+      - type: tags
+        value:
+          roles: [B]
+          tags: [ '感知训练']    
+    short_story: |
+      感知高的人“在他人死亡瞬间能通过接触死者获得更清楚的神迹体验”。
+      ${roles.A.name} 在训练 ${roles.B.name} 的感知力。 
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          社会上确信感知高的人“在他人死亡瞬间能通过接触死者来获得更清楚的神迹体验”。
+          ${roles.A.name} 在训练 ${roles.B.name} 的感知力，期望将来 ${roles.B.name} 能破解神的秘密。 
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。
+
+  - title: find_truth
+    trigger_event: ['died']
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+        tags: ['感知训练']
+    constraints:
+      - type: occurrence
+        value: 10
+    short_story: |
+      ${roles.A.name} 濒临死亡， 让 ${roles.B.name} 的来送他一程，并借机窥探天机，发现原来世界是AI模拟的真相。 
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          ${roles.A.name} 濒临死亡， 让 ${roles.B.name} 的来送他一程，并借机窥探天机。
+          ${roles.B.name} 握着 ${roles.A.name} 的手，在他死亡瞬间，脑袋里得到一个答案：世界是高级智能AI模拟的。
+          能窥探到天机的原因是一个人死亡的时候AI会回收资源，那一瞬间会打破意识壁垒。 
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。
+
+
+  - title: argue
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        status: ['school/teacher']
+      - name: B
+        require: true
+        status: ['school/teacher']
+    constraints:
+      - type: occurrence
+        value: 10
+    short_story: |
+      社会上传言，通过接触濒死之人得到的真相说世界是AI模拟的，人类实际没有意志。
+      ${roles.A.name}不愿意相信这个结果，认为这个事实会让世界陷入崩溃。
+      ${roles.B.name}坚持追求真相，两人为此展开辩论。
+    prompt:
+      requirements:
+        - "不超过200字"
+      template: |
+        当前发生的事件是：
+          社会上传言，通过接触濒死之人得到的真相说世界是AI模拟的，人类实际没有意志。
+          ${roles.A.name}不愿意相信这个结果，认为这个事实会让世界陷入崩溃。
+          ${roles.B.name}坚持追求真相，两人为此展开辩论。
+        请以小说叙事的风格，把这个事件演绎成一个故事片段。

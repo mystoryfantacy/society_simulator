@@ -1,0 +1,175 @@
+
+- age: 1
+  motivation: "依恋家庭温暖"
+  emotion: "纯粹的安全感"
+  action: "紧贴父母"
+  objective_result: "被温柔照顾"
+  subjective_interpretation: "世界是温暖的"
+
+- age: 2
+  motivation: "确认家庭的稳定性"
+  emotion: "无忧无虑"
+  action: "跟在家人身后探索"
+  objective_result: "家人始终在身旁"
+  subjective_interpretation: "我不会被丢下"
+
+- age: 3
+  motivation: "享受幸福日常"
+  emotion: "快乐满足"
+  action: "与家人一起玩耍"
+  objective_result: "日子平静幸福"
+  subjective_interpretation: "幸福是理所当然的"
+
+- age: 4
+  motivation: "扩大自己的小小世界"
+  emotion: "愉悦与好奇"
+  action: "结交邻家朋友"
+  objective_result: "获得轻松友谊"
+  subjective_interpretation: "人们会一直陪着我"
+
+- age: 5
+  motivation: "保持与世界的亲密"
+  emotion: "快乐兴奋"
+  action: "在学校结交新朋友"
+  objective_result: "受欢迎"
+  subjective_interpretation: "世界张开怀抱欢迎我"
+
+- age: 6
+  motivation: "巩固关系"
+  emotion: "天真依赖"
+  action: "主动黏着好友"
+  objective_result: "友谊稳固"
+  subjective_interpretation: "亲密关系永远不会变"
+
+- age: 7
+  motivation: "保护小小的幸福圈"
+  emotion: "轻微占有欲"
+  action: "希望朋友只陪自己"
+  objective_result: "朋友开始有其他玩伴"
+  subjective_interpretation: "为什么大家会离我远一点？"
+
+- age: 8
+  motivation: "维持地位与关系"
+  emotion: "小小焦虑"
+  action: "更加热情地对朋友好"
+  objective_result: "朋友对他依然友善"
+  subjective_interpretation: "只要我努力，世界就不会变"
+
+- age: 9
+  motivation: "对抗感受到的变化"
+  emotion: "不安全感"
+  action: "拉住旧友，不愿社交扩展"
+  objective_result: "出现第一次被冷落的体验"
+  subjective_interpretation: "为什么别人会忘记我？"
+
+- age: 10
+  motivation: "维持自我重要性"
+  emotion: "敏感与脆弱"
+  action: "更加依赖父母和好友"
+  objective_result: "世界开始不再以他为中心"
+  subjective_interpretation: "幸福开始变得不牢靠"
+
+- age: 11
+  motivation: "抓住正在流失的东西"
+  emotion: "焦灼"
+  action: "努力融入新的同学圈"
+  objective_result: "关系时冷时热"
+  subjective_interpretation: "长大后大家都变了"
+
+- age: 12
+  motivation: "理解人情冷暖"
+  emotion: "第一次真切失落"
+  action: "在失去旧友后沉默"
+  objective_result: "友情断裂"
+  subjective_interpretation: "原来幸福会消失"
+
+- age: 13
+  motivation: "寻找新的依靠"
+  emotion: "孤独"
+  action: "尝试与新同学建立连接"
+  objective_result: "部分成功但不如童年亲密"
+  subjective_interpretation: "再也找不回当初的感觉了"
+
+- age: 14
+  motivation: "让自己不被遗忘"
+  emotion: "不安混杂渴望"
+  action: "努力表现自己"
+  objective_result: "得到短暂关注"
+  subjective_interpretation: "关注来得快去得也快"
+
+- age: 15
+  motivation: "确认自己还重要"
+  emotion: "自我怀疑"
+  action: "在学习或社团中拼命努力"
+  objective_result: "取得成绩但无人共分享"
+  subjective_interpretation: "成功不能换回失去的人"
+
+- age: 16
+  motivation: "抵抗孤独"
+  emotion: "低沉"
+  action: "主动贴近少数信任的人"
+  objective_result: "得到有限回应"
+  subjective_interpretation: "每个人都有自己的世界"
+
+- age: 17
+  motivation: "接受关系的更迭"
+  emotion: "带点苦涩的成熟"
+  action: "停止强求旧友谊"
+  objective_result: "关系自然疏远"
+  subjective_interpretation: "我必须习惯告别"
+
+- age: 18
+  motivation: "面对新的阶段"
+  emotion: "复杂而坚定"
+  action: "踏入成年世界"
+  objective_result: "家人忙碌，朋友们分散"
+  subjective_interpretation: "成长意味着分离"
+
+- age: 19
+  motivation: "寻找新的意义"
+  emotion: "平静中的落寞"
+  action: "建立新的社交结构"
+  objective_result: "普通但稳定"
+  subjective_interpretation: "新的关系不会像过去那样美好"
+
+- age: 20
+  motivation: "修复与人之间的距离"
+  emotion: "温和且脆弱的希望"
+  action: "尝试深入交流"
+  objective_result: "偶尔成功，有时失败"
+  subjective_interpretation: "人与人的距离难以保证"
+
+- age: 21
+  motivation: "接受生活的不确定性"
+  emotion: "淡淡的悲伤"
+  action: "不再把人当成永恒"
+  objective_result: "更稳重，但更孤独"
+  subjective_interpretation: "没有任何关系能被保证"
+
+- age: 22
+  motivation: "建立属于自己的生活"
+  emotion: "成熟的冷静"
+  action: "投入事业或兴趣"
+  objective_result: "生活稳定但缺乏热烈"
+  subjective_interpretation: "稳定并不等于幸福"
+
+- age: 23
+  motivation: "寻找不会离开的东西"
+  emotion: "内心安静但空洞"
+  action: "依附于可控的习惯和节奏"
+  objective_result: "获得可预测的生活"
+  subjective_interpretation: "不再期待永恒的关系"
+
+- age: 24
+  motivation: "重新定义幸福"
+  emotion: "带点哀愁的释然"
+  action: "接受童年已无法回到"
+  objective_result: "开始拥抱现实"
+  subjective_interpretation: "宝贵的东西只存在记忆里"
+
+- age: 25
+  motivation: "活成自己的样子"
+  emotion: "平稳、温柔、带伤"
+  action: "以成熟的方式处理关系"
+  objective_result: "建立属于自己的安稳"
+  subjective_interpretation: "幸福会消逝，但我依然能继续前行"

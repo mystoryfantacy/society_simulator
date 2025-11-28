@@ -1,0 +1,183 @@
+category: Storylet03
+events:
+  - title: 老师职责课
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: ${roles.B.name} 让 ${roles.A.name} 第一次明白：老师不是传授知识，而是帮助学生找到在世界中继续生活的意义。"
+    prompt:
+      requirements:
+        - "不超过160字"
+      template: |
+        你正在叙述 ${roles.A.name} 的人生故事。
+        今天的课程主题是“老师的职责是什么”。${roles.B.name} 说：老师不是给答案，而是帮助别人找到每天都能做的一件事。
+        描述这句话如何改变了 ${roles.A.name} 对未来的理解。
+
+  - title: 面对迷茫的同学
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 2
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同学']
+    short_story: "${roles.B.name} 因为找不到生活意义而失落，${roles.A.name} 分享课堂中的理念：从每天做的微小事情开始。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        描述 ${roles.A.name} 如何安慰迷茫的 ${roles.B.name}，以及在说这些话时意识到自己正在扮演“老师”的角色。
+
+  - title: 教师见习日
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        status: ['middle/student']
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 第一次以见习老师身份走进低年级课堂，面对孩子们期待的眼睛，他感到从未有过的重量。"
+    prompt:
+      requirements:
+        - "不超过160字"
+      template: |
+        用第一人称叙述：站上讲台时的紧张与责任感，以及意识到“被需要”意味着什么。
+
+  - title: 指导迷茫的学生
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 2
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:老师']
+    short_story: "${roles.A.name} 耐心引导 ${roles.B.name} 找到每日可做的事情，让学生第一次感受到自己的价值。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        描述 ${roles.A.name} 如何帮助 ${roles.B.name} 理解日常行动的意义，并让学生感受到自己存在的价值。
+
+  - title: 班级例会
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+    constraints:
+      - type: occurrence
+        value: 2
+    short_story: "${roles.A.name} 召集学生们，分享过去一周的努力与收获，并鼓励他们每天都找到可以做的事情。"
+    prompt:
+      requirements:
+        - "不超过160字"
+      template: |
+        描述班级例会中 ${roles.A.name} 鼓励学生、总结进展，并传递教育的核心：每天都有事情可做，才有意义。
+
+  - title: 教师交流会
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 2
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同事']
+    short_story: "${roles.A.name} 在教师交流会上，与 ${roles.B.name} 讨论如何让学生每天都能找到事情做，感受到存在的意义。"
+    prompt:
+      requirements:
+        - "不超过160字"
+      template: |
+        描述 ${roles.A.name} 和 ${roles.B.name} 在教师交流会上的讨论，分享教学方法和对学生存在意义的理解。
+
+  - title: 学生成长观察
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 2
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:老师']
+    short_story: "${roles.A.name} 看到 ${roles.B.name} 独立完成学习任务，内心感受到教师职责的价值与满足。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        描述 ${roles.A.name} 看到学生 ${roles.B.name} 自主完成每日任务时的感受，以及教师角色的价值认知。
+
+  - title: 反思工作
+    trigger_event: []
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+        status: ['primary/teacher']
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 在教师节回顾过去一年的教学，思考如何让学生每天都能找到可做的事情，意识到教师职责的核心。"
+    prompt:
+      requirements:
+        - "不超过160字"
+      template: |
+        描述 ${roles.A.name} 在教师节进行反思，总结过去一年的教学经验，并明确教师职责的意义：引导学生找到每天可做的事情。

@@ -1,0 +1,335 @@
+category: Storylet01
+events:
+  - title: 出生
+    trigger_event: ["get_born"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [出生, 英雄]
+    roles:
+      - name: A
+        require: true
+        age_in: [1]
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 伴随着异象出生，这个孩子的未来可能不平凡"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：${roles.A.name} 伴随预示其不平凡的异象出生。
+
+  - title: 出生
+    trigger_event: ["get_born"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [出生, 富贵]
+    roles:
+      - name: A
+        require: true
+        age_in: [1]
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 承载着巨大家族的巨大期望出生"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：${roles.A.name} 出生在显赫或承担重要责任的家族中，出生地点和仪式都极尽庄重，象征着他/她将继承沉重的衣钵。
+
+
+  - title: 出生
+    trigger_event: ["get_born"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [出生, 平凡]
+    roles:
+      - name: A
+        require: true
+        age_in: [1]
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 平平安安地在医院出生，全家都感到温馨幸福"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：${roles.A.name} 孩子在一家普通医院的产房里顺利降生，过程平静无波澜。父母只是普通的工薪阶层，为孩子的健康感到由衷的喜悦，没有复杂的背景或仪式。
+
+  - title: 出生
+    trigger_event: ["get_born"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [出生, 悲惨]
+    roles:
+      - name: A
+        require: true
+        age_in: [1]
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 在极度匮乏的环境中的出生并艰难存活"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：${roles.A.name} 孩子出生在贫困、疾病或战乱的环境中，其降生本身就是一次对命运的艰难抗争。缺乏必要的医疗和资源，父母必须竭尽全力才能确保孩子活下来。
+
+  - title: 上小学
+    trigger_event: ["go_to_PrimarySchool"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [英雄]
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+      - name: C
+        require: false
+        status: ['primary/teacher']
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 第一天上小学，表现得与众不同，未来不凡。得到了 ${roles.B.name} 的敬佩。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：
+            ${roles.A.name} 第一天上小学，表现得与众不同，未来不凡。与 ${roles.B.name} 的对话让人惊叹。
+            <?roles.C> ${roles.A.name} 看在眼里，对${roles.A.name}充满期待 </roles.C>
+
+  - title: 上小学
+    trigger_event: ["go_to_PrimarySchool"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [富贵]
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+      - name: C
+        require: false
+        status: ['primary/teacher']
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 第一天上小学，表现得非常富有，${roles.B.name} 很羡慕。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：
+            ${roles.A.name} 第一天上小学，透露着富有的家境和优秀的教养。${roles.B.name} 很羡慕。
+            <?roles.C> ${roles.A.name} 看在眼里，对${roles.A.name}很是欣赏 </roles.C>
+
+  - title: 上小学
+    trigger_event: ["go_to_PrimarySchool"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [平凡]
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 第一天上小学，离开父母之后哭了一会儿，很快就与 ${roles.B.name} 玩在了一起。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：
+            ${roles.A.name} 第一天上小学，离开父母之后哭了一会儿，很快就与 ${roles.B.name} 玩在了一起。
+
+  - title: 上小学
+    trigger_event: ["go_to_PrimarySchool"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [悲惨]
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+      - name: C
+        require: false
+        status: ['primary/teacher']
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 第一天上小学，与 ${roles.B.name} 打了一架，还打输了。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：
+            ${roles.A.name} 第一天上小学，与 ${roles.B.name} 打了一架，还打输了。
+            <?roles.C> 拉开他们，还批评了 ${roles.A.name} </roles.C>
+
+  - title: 运动会高光
+    trigger_event: ["participate_sports_day"]
+    key_word: [胜利, 记录, 荣耀]
+    key_state: []
+    key_event: []
+    tags: [英雄]
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+        # B作为队友或支持者
+      - name: C
+        require: false
+        status: ['primary/teacher']
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 在运动会中实现了惊人的逆转，不仅获得了胜利，还打破了学校记录。${roles.B.name} 激动地为他欢呼。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：
+            ${roles.A.name} 参加运动会，在落后情况下实现了戏剧性逆转，赢得了关键比赛，并打破了学校记录。${roles.B.name} 是他最忠实的呐喊者。
+            <?roles.C> 老师 ${roles.C.name} 兴奋地将 ${roles.A.name} 举起，宣布了这项荣耀 </roles.C>
+
+  - title: 运动会特权
+    trigger_event: ["participate_sports_day"]
+    key_word: [特权, 优待, 争议]
+    key_state: []
+    key_event: []
+    tags: [富贵]
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+        # B作为竞争者或被影响者
+      - name: C
+        require: false
+        status: ['primary/teacher']
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 在运动会中因其优越的家庭背景获得了特殊优待，这让 ${roles.B.name} 感到不公。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：
+            ${roles.A.name} 参加运动会时，使用了父母特意定制的昂贵装备或获得了裁判/老师的特殊照顾，以微弱优势战胜了 ${roles.B.name}。
+            <?roles.C> 老师 ${roles.C.name} 默认了这种不公，并为 ${roles.A.name} 颁奖 </roles.C>
+
+  - title: 运动会参与
+    trigger_event: ["participate_sports_day"]
+    key_word: [参与, 普通, 友谊]
+    key_state: []
+    key_event: []
+    tags: [平凡]
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+        # B作为普通队友或同伴
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 参加了运动会，没有得奖，但与 ${roles.B.name} 一起度过了充满欢笑的一天。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：
+            ${roles.A.name} 参加运动会，成绩中规中矩，但在等候区和 ${roles.B.name} 分享零食，互相画脸，度过了愉快而普通的一天。
+
+  - title: 运动会挫折
+    trigger_event: ["participate_sports_day"]
+    key_word: [失败, 受伤, 嘲笑]
+    key_state: []
+    key_event: []
+    tags: [悲惨]
+    roles:
+      - name: A
+        require: true
+      - name: B
+        require: true
+        # B作为嘲笑者或无视者
+      - name: C
+        require: false
+        status: ['primary/teacher']
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "${roles.A.name} 在比赛中意外受伤，不仅成绩垫底，还被 ${roles.B.name} 嘲笑。"
+    prompt:
+      requirements:
+        - "不超过150字"
+      template: |
+        当前发生的事件是：
+            ${roles.A.name} 参加比赛时意外扭伤了脚踝，不得不痛苦地退出，成绩垫底。 ${roles.B.name} 看到后不仅没有帮忙，反而和其他同学一起发出嘲笑声。
+            <?roles.C> 老师 ${roles.C.name} 只是简单地处理了伤口，并没有过多的安慰 </roles.C>
+
+  - title:  "找到工作"
+    trigger_event: ["become_teacher"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: [悲惨]
+    roles:
+      - name: A
+        require: true
+      - name: B 
+        require: false
+    constraints:
+      - type: occurrence
+        value: 1
+      - type: relation
+        value:
+          roles: [A, B]
+          is: ['school:同事']
+    short_story: "${roles.A.name} 大学毕业后入职报道正式成为一名老师。"
+    prompt:
+      requirements:
+        - "不超过100字"
+      template: |
+        当前角色为
+          ${roles.A.name}，年龄 ${roles.A.age} ；
+
+        当前发生的事件是：
+          大学毕业后入职报道正式成为一名老师。
+          <?roles.B> 与 ${roles.B.name} 成为同事。</roles.B>
+
+  - title: 第一堂课
+    trigger_event: ["become_teacher"]
+    key_word: []
+    key_state: []
+    key_event: []
+    tags: []
+    roles:
+      - name: A
+        require: true
+    constraints:
+      - type: occurrence
+        value: 1
+    short_story: "站上讲台的那一刻，${roles.A.name} 的声音有些发抖，但看到孩子们期待的眼睛，他知道意义延续下去了。"
+    prompt:
+      requirements:
+        - "不超过160字"
+      template: |
+        "站上讲台的那一刻，${roles.A.name} 的声音有些发抖，但看到孩子们期待的眼睛，他知道意义延续下去了。"

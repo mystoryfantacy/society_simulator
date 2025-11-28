@@ -1,0 +1,175 @@
+
+- age: 1
+  motivation: "希望被家人温柔接纳"
+  emotion: "本能依恋"
+  action: "依偎在家人怀里"
+  objective_result: "得到基本照顾"
+  subjective_interpretation: "被接纳是一种温暖的感觉"
+
+- age: 2
+  motivation: "确认自己没被忽视"
+  emotion: "轻微不安"
+  action: "寻找父亲的目光"
+  objective_result: "父亲忙碌并未察觉"
+  subjective_interpretation: "也许我不够重要"
+
+- age: 3
+  motivation: "渴望在家族中占有位置"
+  emotion: "羞怯与期待并存"
+  action: "谨慎参加家族训练观察"
+  objective_result: "被当作软弱而忽略"
+  subjective_interpretation: "我总是达不到大家的期望"
+
+- age: 4
+  motivation: "希望表现得更好以获得认可"
+  emotion: "紧张与自责"
+  action: "尝试模仿优秀族人的动作"
+  objective_result: "动作笨拙被轻视"
+  subjective_interpretation: "我天生就比别人差吗"
+
+- age: 5
+  motivation: "希望有人站在自己这边"
+  emotion: "敏感的孤单"
+  action: "躲到角落里不敢展示自己"
+  objective_result: "与同龄人更加疏离"
+  subjective_interpretation: "我好像没有存在感"
+
+- age: 6
+  motivation: "寻找能被理解的温暖"
+  emotion: "温和但脆弱"
+  action: "悄悄观察其他孩子玩耍"
+  objective_result: "未能融入"
+  subjective_interpretation: "他们看不到我"
+
+- age: 7
+  motivation: "希望证明自己不是拖累"
+  emotion: "忐忑和羞耻"
+  action: "强迫自己参加训练"
+  objective_result: "身体不适落后被批评"
+  subjective_interpretation: "我真的很没用"
+
+- age: 8
+  motivation: "渴望被看见一次"
+  emotion: "微弱的希望"
+  action: "鼓起勇气展示柔拳基础"
+  objective_result: "表现平庸"
+  subjective_interpretation: "即使努力也不够好"
+
+- age: 9
+  motivation: "想成为能让家人安心的人"
+  emotion: "害怕让别人失望"
+  action: "更加刻苦练习"
+  objective_result: "进步仍不明显"
+  subjective_interpretation: "努力好像改变不了什么"
+
+- age: 10
+  motivation: "被一句鼓励话语支撑下去"
+  emotion: "脆弱的坚持"
+  action: "默默做比同龄人更多的基础训练"
+  objective_result: "无人注意"
+  subjective_interpretation: "我只能继续坚持"
+
+- age: 11
+  motivation: "第一次想保护别人"
+  emotion: "真诚温柔"
+  action: "在学校小心帮助被欺负的孩子"
+  objective_result: "对方感到被支持"
+  subjective_interpretation: "我至少能带给别人一点力量"
+
+- age: 12
+  motivation: "渴望被喜欢的人认可（鸣人）"
+  emotion: "羞涩与崇拜"
+  action: "远远观察鸣人的努力"
+  objective_result: "无人察觉她的关注"
+  subjective_interpretation: "我希望自己也能像他一样努力"
+
+- age: 13
+  motivation: "成为能与他肩并肩的人"
+  emotion: "自卑但坚定"
+  action: "每天重复基础体术训练"
+  objective_result: "族人仍不看好她"
+  subjective_interpretation: "无论别人看不看见，我自己不能放弃"
+
+- age: 14
+  motivation: "提升自信心"
+  emotion: "轻微焦虑"
+  action: "写训练日记鼓励自己"
+  objective_result: "心态略有改善"
+  subjective_interpretation: "也许我能变得更坚强"
+
+- age: 15
+  motivation: "想在中忍考试前不拖团队后腿"
+  emotion: "紧张但有决心"
+  action: "加倍练习柔拳"
+  objective_result: "实力仍与天才差距明显"
+  subjective_interpretation: "那我只能再努力一点"
+
+- age: 16
+  motivation: "确认自己的价值"
+  emotion: "深深的自我怀疑"
+  action: "在比赛中拼尽全力对战宁次"
+  objective_result: "尽管失败却赢得尊重"
+  subjective_interpretation: "原来努力本身也值得肯定"
+
+- age: 17
+  motivation: "不再逃避自己的弱点"
+  emotion: "柔和的勇气"
+  action: "主动向族人请教技巧"
+  objective_result: "得到少量指导"
+  subjective_interpretation: "我正在变得更坚强"
+
+- age: 18
+  motivation: "成为能守护所爱之人"
+  emotion: "温柔却坚定的决心"
+  action: "迎战佩恩时挺身保护鸣人"
+  objective_result: "被重创但改变局势"
+  subjective_interpretation: "为了保护重要的人，我不会再退缩"
+
+- age: 19
+  motivation: "继续变得更强"
+  emotion: "稳重而持续的动力"
+  action: "训练柔拳与查克拉控制"
+  objective_result: "实力大幅提升"
+  subjective_interpretation: "我终于在成长"
+
+- age: 20
+  motivation: "承担家族责任"
+  emotion: "平静中的压力"
+  action: "开始参与族内决策训练"
+  objective_result: "被认可为未来支柱"
+  subjective_interpretation: "我也能成为值得信赖的人"
+
+- age: 21
+  motivation: "修补家族关系"
+  emotion: "细腻的共情"
+  action: "主动与宁次家系沟通"
+  objective_result: "关系改善"
+  subjective_interpretation: "我能让家人更接近"
+
+- age: 22
+  motivation: "成为战场上的可靠忍者"
+  emotion: "坚定自信"
+  action: "在第四次忍界大战中稳定发挥"
+  objective_result: "被同伴评价为可靠"
+  subjective_interpretation: "我不是以前那个胆小的孩子了"
+
+- age: 23
+  motivation: "不再隐藏情感"
+  emotion: "温柔坦率"
+  action: "表达对鸣人的关心"
+  objective_result: "关系明显拉近"
+  subjective_interpretation: "坦诚让彼此更靠近"
+
+- age: 24
+  motivation: "构筑属于自己的羁绊"
+  emotion: "幸福与踏实"
+  action: "逐渐与鸣人建立亲密关系"
+  objective_result: "两人相互信任依靠"
+  subjective_interpretation: "我终于被看见了"
+
+- age: 25
+  motivation: "成为能守护他人的核心力量"
+  emotion: "成熟温柔的坚定"
+  action: "以自身成长支撑家族与所爱的人"
+  objective_result: "被视为温柔却极强的存在"
+  subjective_interpretation: "温柔不是弱点，它是我的力量"

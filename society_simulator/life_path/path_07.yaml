@@ -1,0 +1,174 @@
+- age: 1
+  motivation: "确认自己存在"             
+  emotion: "不安定的孤独"                 
+  action: "渴望亲近家人"                 
+  objective_result: "被家人刻意保持距离" 
+  subjective_interpretation: "连家人都害怕我"
+
+- age: 2
+  motivation: "寻找安全感"
+  emotion: "恐惧"
+  action: "依赖性地靠近照顾者"
+  objective_result: "照顾者对他保持戒备"
+  subjective_interpretation: "我是危险的"
+
+- age: 3
+  motivation: "弄懂自己为什么被孤立"
+  emotion: "困惑"
+  action: "观察其他孩子的互动"
+  objective_result: "无论靠近谁都被避开"
+  subjective_interpretation: "世界本来就不需要我"
+
+- age: 4
+  motivation: "证明自己不是怪物"
+  emotion: "脆弱与敏感"
+  action: "试着温柔对别人"
+  objective_result: "大家的恐惧更强"
+  subjective_interpretation: "我越温柔，他们越害怕"
+
+- age: 5
+  motivation: "从缺爱中求生"
+  emotion: "空洞"
+  action: "被迫学会独自生活"
+  objective_result: "长期被单独放置"
+  subjective_interpretation: "没有人会来救我"
+
+- age: 6
+  motivation: "渴望哪怕一丝肯定"
+  emotion: "微弱的期待"
+  action: "努力向同龄人靠近"
+  objective_result: "造成对方惊恐退缩"
+  subjective_interpretation: "我与世界不相容"
+
+- age: 7
+  motivation: "确认自己还像个普通孩子"
+  emotion: "压抑"
+  action: "偷偷模仿普通孩子的活动"
+  objective_result: "被误认为威胁，遭到驱赶"
+  subjective_interpretation: "我永远无法融入"
+
+- age: 8
+  motivation: "理解自己的孤独"
+  emotion: "麻木"
+  action: "频繁问母亲和监护者'我是谁'"
+  objective_result: "得到含糊或冷漠的答复"
+  subjective_interpretation: "没有人愿意告诉我真相"
+
+- age: 9
+  motivation: "强迫世界承认自己的存在"
+  emotion: "压抑的愤怒"
+  action: "无意识释放力量造成破坏"
+  objective_result: "村民更加恐惧"
+  subjective_interpretation: "只有破坏能让人注意到我"
+
+- age: 10
+  motivation: "试图控制自己的力量"
+  emotion: "焦躁"
+  action: "自学孤独的训练"
+  objective_result: "力量失控造成误伤"
+  subjective_interpretation: "我连自己都没法控制"
+
+- age: 11
+  motivation: "弄清自己生命的意义"
+  emotion: "深度孤立"
+  action: "沉迷独处与自我对话"
+  objective_result: "与群体完全断联"
+  subjective_interpretation: "世界没有为我留位置"
+
+- age: 12
+  motivation: "确定自我价值的方式"
+  emotion: "黑暗的决意"
+  action: "把“生存”与“被惧怕”绑定"
+  objective_result: "第一次主动吓退他人"
+  subjective_interpretation: "如果不被爱，那就被畏惧"
+
+- age: 13
+  motivation: "以恐惧维持存在感"
+  emotion: "空洞的强硬"
+  action: "以力量回应所有冒犯"
+  objective_result: "被视为不可接触"
+  subjective_interpretation: "这是我唯一能活着的方式"
+
+- age: 14
+  motivation: "确认自己是重要的"
+  emotion: "自我防御式的骄傲"
+  action: "主动以力量压迫对手"
+  objective_result: "赢得惧怕而非尊重"
+  subjective_interpretation: "尊重是弱者的幻想"
+
+- age: 15
+  motivation: "让世界不能忽视自己"
+  emotion: "偏执的孤独"
+  action: "不断寻找可击败的目标"
+  objective_result: "进一步被孤立"
+  subjective_interpretation: "我只能靠踩着他人站稳"
+
+- age: 16
+  motivation: "压制心中的空虚"
+  emotion: "痛苦与愤怒交织"
+  action: "强行让自己变得更强"
+  objective_result: "身体与精神濒临崩溃"
+  subjective_interpretation: "越强越痛苦，但我别无选择"
+
+- age: 17
+  motivation: "找到能让自己停下来的理由"
+  emotion: "疲惫"
+  action: "对自己的暴力倾向有所迟疑"
+  objective_result: "第一次发现自己不想继续伤害别人"
+  subjective_interpretation: "难道我也能改变？"
+
+- age: 18
+  motivation: "理解他人的痛苦"
+  emotion: "微弱的同情"
+  action: "尝试倾听别人"
+  objective_result: "有人不小心向他敞开心扉"
+  subjective_interpretation: "原来我不是唯一痛苦的人"
+
+- age: 19
+  motivation: "建立真正的羁绊"
+  emotion: "从未有过的温暖"
+  action: "第一次主动关心别人"
+  objective_result: "得到谨慎但真实的回应"
+  subjective_interpretation: "我可以被需要"
+
+- age: 20
+  motivation: "修补自己造成的伤害"
+  emotion: "愧疚"
+  action: "以行动保护弱者"
+  objective_result: "获得初步信任"
+  subjective_interpretation: "我也能成为守护者"
+
+- age: 21
+  motivation: "重新定义力量"
+  emotion: "坚定"
+  action: "不再以恐惧换存在"
+  objective_result: "赢得尊重"
+  subjective_interpretation: "力量也可以温柔"
+
+- age: 22
+  motivation: "守护整个群体"
+  emotion: "成熟的责任感"
+  action: "承担要害的职责"
+  objective_result: "被视为真正的领导者候选"
+  subjective_interpretation: "我能为大家带来安全"
+
+- age: 23
+  motivation: "超越过去的自己"
+  emotion: "平静"
+  action: "主动调解冲突、教导后辈"
+  objective_result: "被依赖和信任"
+  subjective_interpretation: "我终于能给予他人安心"
+
+- age: 24
+  motivation: "证明自己属于这个世界"
+  emotion: "柔和与坚定并存"
+  action: "站在群体最前方"
+  objective_result: "在重大事件中发挥关键作用"
+  subjective_interpretation: "我与世界并肩，而非对立"
+
+- age: 25
+  motivation: "让孤独不再重演"
+  emotion: "深沉的爱与理解"
+  action: "以新的方式领导与守护"
+  objective_result: "成为象征希望的人"
+  subjective_interpretation: "曾经被世界拒绝的我，如今能拥抱世界"

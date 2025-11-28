@@ -1,0 +1,175 @@
+
+- age: 1
+  motivation: "寻求安全的依靠"
+  emotion: "朦胧的安心"
+  action: "向信任的人靠拢"
+  objective_result: "形成最初的依恋"
+  subjective_interpretation: "有人在，我就不怕"
+
+- age: 2
+  motivation: "确认世界是温柔的"
+  emotion: "满足、好奇"
+  action: "不断探索但回头确认安全"
+  objective_result: "依恋进一步稳固"
+  subjective_interpretation: "只要转身就能找到怀抱"
+
+- age: 3
+  motivation: "维持稳定的关系"
+  emotion: "轻微的占有欲"
+  action: "黏着最亲近的人"
+  objective_result: "形成深度情感绑定"
+  subjective_interpretation: "你是我世界的中心"
+
+- age: 4
+  motivation: "把爱理解为陪伴"
+  emotion: "柔软、依赖"
+  action: "与重要的人共享日常"
+  objective_result: "建立幸福的日常模式"
+  subjective_interpretation: "幸福就是在一起"
+
+- age: 5
+  motivation: "证明自己值得被爱"
+  emotion: "珍惜、认真"
+  action: "努力表现好、守规矩"
+  objective_result: "获得继续被肯定"
+  subjective_interpretation: "只要我乖，就不会被丢下"
+
+- age: 6
+  motivation: "强化彼此的连接"
+  emotion: "简单而强烈的依恋"
+  action: "保护自己重要的人"
+  objective_result: "关系变得更深"
+  subjective_interpretation: "我也能守护别人"
+
+- age: 7
+  motivation: "避免任何分离"
+  emotion: "不安的占有"
+  action: "随时关注重要之人"
+  objective_result: "形成对失去的敏感"
+  subjective_interpretation: "如果你不在，我会害怕"
+
+- age: 8
+  motivation: "维持幸福的完整"
+  emotion: "天真又坚定"
+  action: "努力修补任何小裂缝"
+  objective_result: "建立“必须守住”的信念"
+  subjective_interpretation: "我会让幸福一直存在"
+
+- age: 9
+  motivation: "拒绝变化和失去"
+  emotion: "紧张、抗拒"
+  action: "对可能离开的迹象保持警觉"
+  objective_result: "开始体验不稳定和焦虑"
+  subjective_interpretation: "如果我不够强，一切会破碎"
+
+- age: 10
+  motivation: "在动荡中保护重要的人"
+  emotion: "焦虑与勇气混合"
+  action: "用力维持关系或家庭"
+  objective_result: "过度承担与早熟"
+  subjective_interpretation: "我必须站出来，否则没人能守住我们"
+
+- age: 11
+  motivation: "避免被抛下"
+  emotion: "恐惧被遗忘"
+  action: "加倍努力、加倍付出"
+  objective_result: "形成对他人的过度负责"
+  subjective_interpretation: "我不能松手，一松手就会失去"
+
+- age: 12
+  motivation: "不让心中最重要的人离开"
+  emotion: "急切、执着"
+  action: "拼命维持联系和陪伴"
+  objective_result: "依恋开始带来痛苦"
+  subjective_interpretation: "为什么爱会变得这么难？"
+
+- age: 13
+  motivation: "压下脆弱，维持强大的外壳"
+  emotion: "自我压抑、沉重"
+  action: "变得更强、更能扛"
+  objective_result: "形成保护者的角色"
+  subjective_interpretation: "如果我更强，就不会失去任何人"
+
+- age: 14
+  motivation: "把力量当作避免失去的方式"
+  emotion: "坚定却孤独"
+  action: "努力训练、提升自己"
+  objective_result: "能力增长但情绪更孤立"
+  subjective_interpretation: "我只有强大这一条路"
+
+- age: 15
+  motivation: "与失去的现实拉扯"
+  emotion: "压抑的悲伤"
+  action: "假装无事发生"
+  objective_result: "对痛苦的长期否认"
+  subjective_interpretation: "我不能崩溃，我没有选择"
+
+- age: 16
+  motivation: "证明自己还能守住剩下的"
+  emotion: "决绝、紧绷"
+  action: "把保护作为生存方式"
+  objective_result: "形成使命感与执着"
+  subjective_interpretation: "如果我不守护，谁来守护？"
+
+- age: 17
+  motivation: "在强大与脆弱间寻找平衡"
+  emotion: "内在摇摆"
+  action: "开始意识到自己也需要被照顾"
+  objective_result: "出现自我怀疑"
+  subjective_interpretation: "我也会累，但我不敢说"
+
+- age: 18
+  motivation: "承认失去并理解痛苦"
+  emotion: "哀伤的诚实"
+  action: "第一次正视自己的伤口"
+  objective_result: "从压抑转向疗愈"
+  subjective_interpretation: "原来痛苦不说也不会消失"
+
+- age: 19
+  motivation: "寻找属于自己的道路"
+  emotion: "迷茫但渴望自由"
+  action: "尝试离开旧的角色"
+  objective_result: "独立的萌芽"
+  subjective_interpretation: "我不只是某个人的守护者"
+
+- age: 20
+  motivation: "学习与世界建立新的连接"
+  emotion: "脆弱却向前"
+  action: "尝试建立新的关系"
+  objective_result: "扩展生活的边界"
+  subjective_interpretation: "世界不只剩下失去，我还有未来"
+
+- age: 21
+  motivation: "理解爱与依恋的本质"
+  emotion: "温柔但有所保留"
+  action: "重新定义亲密关系"
+  objective_result: "关系不再被恐惧支配"
+  subjective_interpretation: "我可以爱，也可以不害怕"
+
+- age: 22
+  motivation: "向内建立自我"
+  emotion: "稳定、安静"
+  action: "学习独处与自我调节"
+  objective_result: "内心开始稳固"
+  subjective_interpretation: "我值得幸福，不因别人而定"
+
+- age: 23
+  motivation: "从守护他人转向守护自我"
+  emotion: "温柔而坚决"
+  action: "设定界限、不再过度付出"
+  objective_result: "角色从保护者转为成年人"
+  subjective_interpretation: "我不会再迷失在别人身上"
+
+- age: 24
+  motivation: "活出自己的节奏"
+  emotion: "轻盈、释怀"
+  action: "让过去成为力量而非枷锁"
+  objective_result: "重塑自我叙事"
+  subjective_interpretation: "我的人生不再只关于失去"
+
+- age: 25
+  motivation: "活成自己的样子"
+  emotion: "平稳、温柔、带伤"
+  action: "以成熟的方式处理关系"
+  objective_result: "建立属于自己的安稳"
+  subjective_interpretation: "幸福会消逝，但我依然能继续前行"
