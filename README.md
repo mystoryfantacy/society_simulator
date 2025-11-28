@@ -3,7 +3,7 @@
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 ![Status: 开发中](https://img.shields.io/badge/Status-%E5%BC%80%E5%8F%91%E4%B8%AD-yellow)
 
-**一个由AI驱动的动态多人多视角叙事宇宙。每个角色拥有自主生长的人生，而你们，将决定他们命运的交叉与走向。**
+**一个由AI驱动的基于社会模拟的动态多人多视角叙事引擎。每个角色拥有自主生长的人生，而你们，将决定他们命运的交叉与走向。**
 
 ## 🌌 项目是什么？
 
